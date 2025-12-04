@@ -56,3 +56,5 @@ Write-Host "Script finished."
 Set objShell = CreateObject("WScript.Shell")
 objShell.Run "powershell.exe -ExecutionPolicy Bypass -File ""C:\Users\admin2\Desktop\1.ps1""", 0, False
 
+=====================powershell
+powershell.exe -ExecutionPolicy Bypass -File "C:\Users\admin2\Desktop\1.ps1"
