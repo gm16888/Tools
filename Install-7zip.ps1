@@ -50,3 +50,9 @@ if (Test-Path $7zipPath) {
 }
 
 Write-Host "Script finished."
+
+
+==========================================================================vbs
+Set objShell = CreateObject("WScript.Shell")
+objShell.Run "powershell.exe -ExecutionPolicy Bypass -File ""C:\Users\admin2\Desktop\1.ps1""", 0, False
+
